@@ -293,6 +293,13 @@ section[id]{scroll-margin-top:84px}
 .ai-gallery{grid-template-columns:repeat(3,1fr);margin-top:24px}
 .ai-gallery .shot .zoom{aspect-ratio:auto !important}
 .ai-gallery .shot .zoom img{height:auto !important;object-fit:initial}
+.ai-stats2{margin-top:16px}
+.ai-stats2 div{background:var(--glen);border-color:var(--glen)}
+.ai-stats2 b{color:var(--cream)}
+.ai-stats2 span{color:#cfd8c9}
+.ai-round1{margin-top:56px}
+.ai-table td.who{white-space:normal;min-width:150px}
+@media (max-width:640px){.ai-stats2{margin-top:10px}}
 .ai-note{font-size:13px;color:var(--muted);margin-top:18px;max-width:760px}
 @media (max-width:900px){.ai-gallery{grid-template-columns:1fr}}
 /* ---------- scorecard ---------- */
@@ -706,11 +713,55 @@ html,body{overflow-x:clip}
       </div>
       <div class="proof-side">
         <div class="big"><b>~15,000</b><span>active users in Forno Santo's first 90 days after launch</span></div>
-        <div class="big"><b>AI answers</b><span>Forno Santo surfaces at or near the top when ChatGPT and Claude are asked about Italian dining in Tulsa. The same playbook now runs across the portfolio.</span></div>
+        <div class="big"><b>AI answers</b><span>Forno Santo surfaces at or near the top when ChatGPT and Claude are asked about Italian dining in Tulsa. On December 21, Google's AI Mode made it the #1 pick for both Italian and pizza downtown. The same playbook now runs across the portfolio.</span></div>
       </div>
     </div>
-    <div class="ai-test">
-      <div class="pair-head"><span class="eyebrow">Live AI test · November 5, 2026</span><h3>We asked the AI what guests ask.</h3></div>
+    <div class="ai-test ai-round2">
+      <div class="pair-head"><span class="eyebrow">Live AI test, round two · December 21, 2026</span><h3>We asked again. Nearly four times the questions.</h3></div>
+      <p class="ai-lede">Six weeks later we ran 47 guest-style questions through Google's AI Mode, ChatGPT and Perplexity, covering every market and most of the restaurants the first test missed.</p>
+      <div class="shop-stats ai-stats">
+        <div><b>41 of 47</b><span>questions answered with a McNellie's restaurant</span></div>
+        <div><b>30</b><span>times named the #1 pick</span></div>
+        <div><b>Top 3</b><span>every single time a McNellie's restaurant was named</span></div>
+        <div><b>17 of 19</b><span>restaurants on the new platform recommended by name</span></div>
+      </div>
+      <div class="shop-stats ai-stats ai-stats2">
+        <div><b>8 of 8</b><span>ChatGPT questions answered with a McNellie's restaurant, seven as the #1 pick</span></div>
+        <div><b>4 of 5</b><span>markets with a #1 pick: Tulsa, Jenks, Oklahoma City and Little Rock</span></div>
+        <div><b>30 of 33</b><span>Google answers that linked to the restaurant's own new website</span></div>
+        <div><b>7 of 8</b><span>repeat questions on Google that held their November rank</span></div>
+      </div>
+      <div class="ai-table-wrap">
+        <table class="ai-table">
+          <thead><tr><th>What we asked</th><th>AI tool</th><th>Recommended</th><th>Rank</th><th>What it said</th></tr></thead>
+          <tbody>
+          <tr><td data-label="What we asked" class="q">"where to watch the game near ONEOK Field in Tulsa"</td><td data-label="AI tool">Google AI Mode</td><td data-label="Recommended" class="who">Elgin Park, McNellie's Pub, Fassler Hall</td><td data-label="Rank"><span class="rank-pill gold">#1, #2, #3</span></td><td data-label="What it said" class="why">A clean sweep: all three top spots are McNellie's restaurants</td></tr>
+          <tr><td data-label="What we asked" class="q">"best Italian restaurant in Tulsa"</td><td data-label="AI tool">Google AI Mode</td><td data-label="Recommended" class="who">Malfi Enoteca, Forno Santo</td><td data-label="Rank"><span class="rank-pill gold">#1, #2</span></td><td data-label="What it said" class="why">The top two picks citywide, each linked to its new site</td></tr>
+          <tr><td data-label="What we asked" class="q">"best Italian restaurant in downtown Tulsa"</td><td data-label="AI tool">Google AI Mode + ChatGPT</td><td data-label="Recommended" class="who">Forno Santo</td><td data-label="Rank"><span class="rank-pill gold">#1</span></td><td data-label="What it said" class="why">Google's top pick downtown; ChatGPT ranked it #2 as best modern Italian</td></tr>
+          <tr><td data-label="What we asked" class="q">"best pizza in downtown Tulsa"</td><td data-label="AI tool">Google AI Mode</td><td data-label="Recommended" class="who">Forno Santo</td><td data-label="Rank"><span class="rank-pill gold">#1</span></td><td data-label="What it said" class="why">Listed first for sit-down dinners, handmade pasta and weekday lunch</td></tr>
+          <tr><td data-label="What we asked" class="q">"best pub in Midtown Oklahoma City"</td><td data-label="AI tool">Google AI Mode + ChatGPT</td><td data-label="Recommended" class="who">McNellie's Pub OKC</td><td data-label="Rank"><span class="rank-pill gold">#1</span></td><td data-label="What it said" class="why">Top pick on both tools; Google put Fassler Hall at #2</td></tr>
+          <tr><td data-label="What we asked" class="q">"best sushi in downtown Tulsa"</td><td data-label="AI tool">Google AI Mode + ChatGPT</td><td data-label="Recommended" class="who">Yokozuna</td><td data-label="Rank"><span class="rank-pill gold">#1</span></td><td data-label="What it said" class="why">Best overall on both, for creative rolls and happy hour</td></tr>
+          <tr><td data-label="What we asked" class="q">"best brunch in Utica Square Tulsa"</td><td data-label="AI tool">Google AI Mode + ChatGPT</td><td data-label="Recommended" class="who">Wild Fork</td><td data-label="Rank"><span class="rank-pill gold">#1</span></td><td data-label="What it said" class="why">Best overall brunch on both; Google also listed Bar Serra</td></tr>
+          <tr><td data-label="What we asked" class="q">"best breakfast in downtown Tulsa"</td><td data-label="AI tool">Google AI Mode + ChatGPT</td><td data-label="Recommended" class="who">Dilly Diner</td><td data-label="Rank"><span class="rank-pill gold">#1</span></td><td data-label="What it said" class="why">Best overall on both tools</td></tr>
+          <tr><td data-label="What we asked" class="q">"best diner in Tulsa"</td><td data-label="AI tool">Google AI Mode</td><td data-label="Recommended" class="who">Dilly Diner</td><td data-label="Rank"><span class="rank-pill gold">#1</span></td><td data-label="What it said" class="why">Top overall pick for its bakery, coffee and all-day menu</td></tr>
+          <tr><td data-label="What we asked" class="q">"best gastropub in downtown Tulsa"</td><td data-label="AI tool">Google AI Mode</td><td data-label="Recommended" class="who">The Tavern, McNellie's Pub</td><td data-label="Rank"><span class="rank-pill gold">#1, #2</span></td><td data-label="What it said" class="why">The Tavern for elevated pub fare, McNellie's for the classic pub</td></tr>
+          <tr><td data-label="What we asked" class="q">"bar with the best beer selection in downtown Tulsa"</td><td data-label="AI tool">Google AI Mode</td><td data-label="Recommended" class="who">McNellie's Pub</td><td data-label="Rank"><span class="rank-pill gold">#1</span></td><td data-label="What it said" class="why">Named the standout for its 60 rotating drafts</td></tr>
+          <tr><td data-label="What we asked" class="q">"best neighborhood pub in midtown Tulsa"</td><td data-label="AI tool">Google AI Mode</td><td data-label="Recommended" class="who">Bishop Quigley</td><td data-label="Rank"><span class="rank-pill gold">#1</span></td><td data-label="What it said" class="why">Top pick, praised for its Guinness and fish and chips</td></tr>
+          <tr><td data-label="What we asked" class="q">"bowling alley with a bar in Tulsa"</td><td data-label="AI tool">Google AI Mode + ChatGPT</td><td data-label="Recommended" class="who">Dust Bowl</td><td data-label="Rank"><span class="rank-pill gold">#1</span></td><td data-label="What it said" class="why">First on both tools; also #1 on Google for Oklahoma City and Little Rock</td></tr>
+          <tr><td data-label="What we asked" class="q">"German beer hall in Oklahoma City"</td><td data-label="AI tool">Google AI Mode</td><td data-label="Recommended" class="who">Fassler Hall</td><td data-label="Rank"><span class="rank-pill gold">#1</span></td><td data-label="What it said" class="why">Also #1 in Tulsa on both tools, and #1 beer garden in Little Rock</td></tr>
+          <tr><td data-label="What we asked" class="q">"best date night restaurant in Jenks"</td><td data-label="AI tool">Google AI Mode</td><td data-label="Recommended" class="who">City Hall</td><td data-label="Rank"><span class="rank-pill gold">#1</span></td><td data-label="What it said" class="why">The pick for an upscale dinner; still #1 for steakhouses in Jenks</td></tr>
+          <tr><td data-label="What we asked" class="q">"best Italian restaurant on Brookside"</td><td data-label="AI tool">Google AI Mode</td><td data-label="Recommended" class="who">Malfi Enoteca</td><td data-label="Rank"><span class="rank-pill gold">#1</span></td><td data-label="What it said" class="why">Best overall Italian meal on Brookside, for its hand-rolled pasta</td></tr>
+          <tr><td data-label="What we asked" class="q">"best steakhouse on Brookside in Tulsa"</td><td data-label="AI tool">Google AI Mode + ChatGPT</td><td data-label="Recommended" class="who">Jimmy's Chophouse</td><td data-label="Rank"><span class="rank-pill gold">#1</span></td><td data-label="What it said" class="why">Top recommendation on both tools</td></tr>
+          <tr><td data-label="What we asked" class="q">"best fried chicken in Tulsa"</td><td data-label="AI tool">Google AI Mode</td><td data-label="Recommended" class="who">Red Light Chicken</td><td data-label="Rank"><span class="rank-pill silver">#2</span></td><td data-label="What it said" class="why">One of two standouts for classic bone-in fried chicken</td></tr>
+          <tr><td data-label="What we asked" class="q">"best Korean restaurant in Tulsa"</td><td data-label="AI tool">Google AI Mode</td><td data-label="Recommended" class="who">Mr. Kim's</td><td data-label="Rank"><span class="rank-pill silver">#2</span></td><td data-label="What it said" class="why">Its top choice for an upscale Korean BBQ dinner</td></tr>
+          <tr><td data-label="What we asked" class="q">"private dining room in downtown Tulsa for a rehearsal dinner"</td><td data-label="AI tool">Google AI Mode</td><td data-label="Recommended" class="who">Forno Santo</td><td data-label="Rank"><span class="rank-pill silver">#2</span></td><td data-label="What it said" class="why">Described all three private rooms by name and guest count</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ai-note">Run from Tulsa on December 21, 2026: 38 questions on Google AI Mode, 8 on ChatGPT (search on, memory off) and 1 on Perplexity before it asked for a login. Questions were written the way a guest would ask, matched to each restaurant's category and neighborhood. Six answers did not name a McNellie's restaurant: frozen yogurt, soft serve, breweries with food, smash burgers (Howdy Burger was #2 in November), holiday party venues, and Perplexity's pick for best Italian citywide. Those are the next targets.</p>
+    </div>
+    <div class="ai-test ai-round1">
+      <div class="pair-head"><span class="eyebrow">The first test · November 5, 2026</span><h3>We asked the AI what guests ask.</h3></div>
       <p class="ai-lede">We typed twelve everyday dining questions into Perplexity and Google's AI Mode, the way a guest would, and wrote down who got recommended.</p>
       <div class="shop-stats ai-stats">
         <div><b>12 of 12</b><span>questions answered with a McNellie's restaurant</span></div>
