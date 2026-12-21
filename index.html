@@ -214,6 +214,10 @@ section[id]{scroll-margin-top:84px}
 .mb.cut{position:relative}
 .mb.cut::before{content:"";position:absolute;left:calc(-1 * clamp(3px,.7vw,8px));top:0;bottom:30px;border-left:2px dashed rgba(64,32,13,.35)}
 .cut-note{position:absolute;top:0;left:calc(50% - 2px);font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.alltime{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 18px;margin:0 0 20px;padding:clamp(20px,3vw,28px) clamp(20px,3vw,30px);border-radius:22px;border:1px solid rgba(241,113,18,.45);background:linear-gradient(90deg,rgba(241,113,18,.16),rgba(241,113,18,.04))}
+.alltime .eyebrow{flex-basis:100%;color:#9fdcae}
+.alltime b{font-family:var(--display);font-size:clamp(40px,6.4vw,76px);line-height:1;color:var(--cream);font-variant-numeric:tabular-nums;white-space:nowrap}
+.alltime .at-sub{color:#cfd8c9;font-size:16px;min-width:0}
 .rec-note{max-width:760px;color:#e9e3d2;margin:6px 0 10px}
 .rec-note b{color:var(--cream)}
 .rec-source{font-size:13px;color:#9fb8a3;max-width:820px}
@@ -587,6 +591,12 @@ html,body{overflow-x:clip}
       </div>
     </figure>
 
+    <div class="alltime">
+      <span class="eyebrow">All-time online sales</span>
+      <b>$1,119,019</b>
+      <span class="at-sub">since 2018, more than $1.1 million. 2026 alone is 18% of it.</span>
+    </div>
+
     <figure class="chart" aria-label="2026 online sales by month on Shopify. March $300; April $10,563; May $14,805; June $16,832; July $27,080; August $1,925; September $4,558; October $5,273; November $53,453; December $65,223 so far.">
       <figcaption><span class="eyebrow">2026 by month on the new store</span><span class="chart-key">Selling from March</span></figcaption>
       <div class="bars mbars" role="img" aria-hidden="true">
@@ -820,7 +830,7 @@ html,body{overflow-x:clip}
   if(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   var single = 'main .sec-head, .ba, .logo-card, .swatches, .lines, .pair-head, .studio, .gallery .shot, .flow, .steps, .proof, .score, .score-sub';
   var groups = '.feat, .marks, .story, .shop-stats, .grid20, .extras, .next-list, .hood, .rollout, .rec-tiles';
-  single += ', .ai-table-wrap, .ai-lede, .rec-big, .chart, .rec-note';
+  single += ', .ai-table-wrap, .ai-lede, .rec-big, .chart, .rec-note, .alltime';
   var targets = [];
   document.querySelectorAll(single).forEach(function(el){ targets.push([el,0]); });
   document.querySelectorAll(groups).forEach(function(g){
