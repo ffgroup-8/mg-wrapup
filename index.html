@@ -189,7 +189,7 @@ section[id]{scroll-margin-top:84px}
 .rec-tiles div{border-radius:18px;padding:22px 22px 20px;background:var(--cream);border-top:5px solid var(--ignite);display:flex;flex-direction:column;justify-content:flex-start;gap:10px;min-width:0;box-shadow:0 10px 24px rgba(0,26,7,.25)}
 .rec-tiles b{font-family:var(--display);font-size:clamp(38px,4.4vw,54px);line-height:1;color:var(--glen);font-variant-numeric:tabular-nums}
 .rec-tiles span{font-size:15px;line-height:1.45;color:var(--stout);font-weight:500}
-.chart{margin:0 0 20px;padding:clamp(20px,3vw,30px);border-radius:22px;background:var(--cream);color:var(--stout)}
+.chart{margin:0 0 20px;padding:clamp(20px,3vw,30px);border-radius:22px;background:#fff;color:var(--stout)}
 .chart figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:18px}
 .chart figcaption .eyebrow{color:var(--clover)}
 .chart-key{font-size:13px;color:var(--muted)}
@@ -198,17 +198,18 @@ section[id]{scroll-margin-top:84px}
 .bars .grid i{position:absolute;left:0;right:0;bottom:var(--y);border-top:1px dashed rgba(64,32,13,.12)}
 .yb,.mb{display:flex;flex-direction:column;align-items:stretch;height:100%;min-width:0;position:relative;z-index:1}
 .col{position:relative;flex:1;display:flex;flex-direction:column;justify-content:flex-end}
-.fill{display:block;height:var(--h);min-height:3px;border-radius:8px 8px 3px 3px;background:linear-gradient(180deg,#5cc06f,var(--clover));transform-origin:bottom}
-.val{font-family:var(--display);font-size:clamp(11px,1.5vw,17px);color:var(--glen);text-align:center;margin-bottom:6px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.fill{display:block;flex:none;height:var(--h);min-height:3px;border-radius:8px 8px 3px 3px;background:linear-gradient(180deg,#5cc06f,var(--clover));transform-origin:bottom}
+.val{flex:none;font-family:var(--display);font-size:clamp(11px,1.5vw,17px);color:var(--glen);text-align:center;margin-bottom:6px;font-variant-numeric:tabular-nums;white-space:nowrap}
 .lab{height:30px;display:flex;align-items:flex-end;justify-content:center;font-size:13px;font-weight:600;color:var(--muted)}
 .lab .short{display:none}
 .yb.covid .fill{background:repeating-linear-gradient(135deg,#9fd4a9 0 8px,#8cc897 8px 16px)}
-.yb.top .fill{background:linear-gradient(180deg,#ff9a4a,var(--ignite));box-shadow:0 0 0 3px rgba(241,113,18,.18),0 12px 26px rgba(241,113,18,.35)}
-.yb.top .fill::before{content:"";display:block;height:14%;margin-top:-14%;border:2px dashed var(--ignite);border-bottom:0;border-radius:8px 8px 0 0;opacity:.7}
-.yb.top .val{color:var(--ignite);font-size:clamp(12px,1.8vw,20px)}
+.yb.top .fill{border-radius:0 0 3px 3px;background:linear-gradient(180deg,#ff9a4a,var(--ignite));box-shadow:0 0 0 3px rgba(241,113,18,.18),0 12px 26px rgba(241,113,18,.35)}
+.yb.top .fill{position:relative}
+.yb.top .fill::before{content:"";position:absolute;left:0;right:0;bottom:100%;height:12px;border:2px dashed var(--ignite);border-bottom:0;border-radius:8px 8px 0 0;opacity:.8}
+.yb.top .val{color:var(--ignite);font-size:clamp(12px,1.8vw,20px);margin-bottom:18px}
 .yb.top .lab{color:var(--stout)}
-.bar-note{position:absolute;left:50%;transform:translateX(-50%);bottom:calc(var(--h) + 34px);font-style:normal;font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;white-space:nowrap;color:var(--muted);background:var(--cream);padding:3px 8px;border-radius:999px;border:1px solid var(--line)}
-.chart-key{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.key{display:inline-block;width:12px;height:12px;border-radius:3px;margin-left:8px}.key.covid{background:repeating-linear-gradient(135deg,#9fd4a9 0 3px,#8cc897 3px 6px)}.key.top{background:var(--ignite)}
+.bar-note{position:absolute;left:50%;transform:translateX(-50%);bottom:calc(var(--h) + 34px);font-style:normal;font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;white-space:nowrap;color:var(--muted);background:#fff;padding:3px 8px;border-radius:999px;border:1px solid var(--line)}
+.chart-key{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.ki{display:inline-flex;align-items:center;gap:6px;white-space:nowrap;margin-right:10px}.key{display:inline-block;width:12px;height:12px;border-radius:3px;flex:none}.key.covid{background:repeating-linear-gradient(135deg,#9fd4a9 0 3px,#8cc897 3px 6px)}.key.top{background:var(--ignite)}
 .mb.live .fill{background:linear-gradient(180deg,#ff9a4a,var(--ignite))}
 .mb.live .val{color:var(--ignite)}
 .mb.cut{position:relative}
@@ -591,7 +592,7 @@ html,body{overflow-x:clip}
     </div>
 
     <figure class="chart" aria-label="Online sales by year, 2018 to 2026. 2018 $23,395; 2019 $63,310; 2020 $164,785; 2021 $92,825; 2022 $109,795; 2023 $113,140; 2024 $153,765; 2025 $201,460; 2026 $203,179 and climbing.">
-      <figcaption><span class="eyebrow">Online sales by year</span><span class="chart-key"><i class="key covid"></i>Covid gift card year <i class="key top"></i>2026, a record and still climbing</span></figcaption>
+      <figcaption><span class="eyebrow">Online sales by year</span><span class="chart-key"><span class="ki"><i class="key covid"></i>Covid gift card year</span><span class="ki"><i class="key top"></i>2026, a record and still climbing</span></span></figcaption>
       <div class="bars ybars" role="img" aria-hidden="true">
         <div class="grid"><i style="--y:25%"></i><i style="--y:50%"></i><i style="--y:75%"></i><i style="--y:100%"></i></div>
         <div class="yb"><div class="col" style="--h:10.63%"><span class="val" title="$23,395">$23K</span><i class="fill"></i></div><span class="lab"><span class="full">2018</span><span class="short">'18</span></span></div><div class="yb"><div class="col" style="--h:28.78%"><span class="val" title="$63,310">$63K</span><i class="fill"></i></div><span class="lab"><span class="full">2019</span><span class="short">'19</span></span></div><div class="yb covid"><div class="col" style="--h:74.90%"><span class="val" title="$164,785">$165K</span><em class="bar-note">Covid gift card rush</em><i class="fill"></i></div><span class="lab"><span class="full">2020</span><span class="short">'20</span></span></div><div class="yb"><div class="col" style="--h:42.19%"><span class="val" title="$92,825">$93K</span><i class="fill"></i></div><span class="lab"><span class="full">2021</span><span class="short">'21</span></span></div><div class="yb"><div class="col" style="--h:49.91%"><span class="val" title="$109,795">$110K</span><i class="fill"></i></div><span class="lab"><span class="full">2022</span><span class="short">'22</span></span></div><div class="yb"><div class="col" style="--h:51.43%"><span class="val" title="$113,140">$113K</span><i class="fill"></i></div><span class="lab"><span class="full">2023</span><span class="short">'23</span></span></div><div class="yb"><div class="col" style="--h:69.89%"><span class="val" title="$153,765">$154K</span><i class="fill"></i></div><span class="lab"><span class="full">2024</span><span class="short">'24</span></span></div><div class="yb"><div class="col" style="--h:91.57%"><span class="val" title="$201,460">$201K</span><i class="fill"></i></div><span class="lab"><span class="full">2025</span><span class="short">'25</span></span></div><div class="yb top"><div class="col" style="--h:92.35%"><span class="val" title="$203,179">$203K</span><i class="fill"></i></div><span class="lab"><span class="full">2026</span><span class="short">'26</span></span></div>
